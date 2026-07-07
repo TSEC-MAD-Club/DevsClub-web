@@ -1,0 +1,11 @@
+packages:
+  - .
+
+allowBuilds:
+  '@firebase/util': false
+  '@parcel/watcher': false
+  esbuild: false
+  protobufjs: false
+  sharp: false
+  unrs-resolver: false
+  vue-demi: false
